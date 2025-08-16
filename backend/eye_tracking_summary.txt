@@ -1,0 +1,14 @@
+Eye Tracking Summary Report
+==================================================
+
+Generated: 2025-08-16 10:34:13
+
+Total Sessions: 33
+Total Events: 46
+Off-screen Events: 13
+On-screen Events: 13
+Total Off-screen Time: 0.00 seconds
+Average Off-screen Duration: 0.00 seconds
+
+Off-screen Event Analysis:
+------------------------------
